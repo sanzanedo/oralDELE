@@ -1,0 +1,7 @@
+{
+  "name": "Practica Oral DELE B2",
+  "description": "Simulador de entrevista oral para el examen DELE B2 con un examinador IA en tiempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
